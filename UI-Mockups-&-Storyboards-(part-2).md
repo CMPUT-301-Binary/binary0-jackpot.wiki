@@ -4,7 +4,11 @@
 [Mockups pdf](https://github.com/CMPUT-301-Binary/binary0-jackpot/blob/main/doc/Part2/Binary0-jackpot.pdf)
 
 ## Storyboard
-<img src="[https://github.com/<org>/<repo>/wiki/attachments/storyboard-frame1.png](https://github.com/CMPUT-301-Binary/binary0-jackpot/blob/main/doc/Part2/Binary0-jackpot.png)" alt="Storyboard Preview" width="700" />
+<img
+  src="https://raw.githubusercontent.com/CMPUT-301-Binary/binary0-jackpot/main/doc/Part2/Binary0-jackpot.png"
+  alt="Storyboard Preview"
+  width="700"
+/>
 
 ### Citation for Software Used:
 Utilized [Figma](https://www.figma.com/) to create the mockups.
