@@ -2,13 +2,22 @@
 
 This is the Wiki for the CMPUT 301 Project made by Team 3 during the Winter 2025 Semester at the University of Alberta.
 
-## Quick Links
+## Team Members
+Name | GitHub
+-- | --
+Hatem Almasri | [hatem-al](https://github.com/hatem-al)
+Hooman Raffieipour | [HRY47](https://github.com/HRY47)
+Jesse Muotoh | [stellarHesk](https://github.com/stellarHesk)
+Liam Parrell | [parallelXYZ](https://github.com/parallelXYZ)
+Syed Ibrahim Mansoor | [ibmansoor](https://github.com/ibmansoor)
+Syed Reza Ali Abdi | [reza-abdi](https://github.com/reza-abdi)
+
 
 ## Communication
 - Discord (server and group)
 - Meeting cadence: Tuesday (5pm - 8pm), Saturday (12 pm onward)
 
-## Deliverables
+## Project Milestones
 
 - **Part 1**
   - [Team Members](https://github.com/CMPUT-301-Binary/binary0-jackpot/blob/main/doc/team.txt)
@@ -25,3 +34,5 @@ This is the Wiki for the CMPUT 301 Project made by Team 3 during the Winter 2025
 - **Part 4**
   - [Final User Interface Mockups]
   - [Final UML Diagram]
+
+
