@@ -1,14 +1,21 @@
 ## Jackpot Wiki
 
-### Home
 - [[Home]]
 
-### Part 2
+<details open>
+  <summary><h3>Part 2</h3></summary>
+
 - [[UI Mockups & Storyboards (part 2)]]
 - [[CRC Cards]]
 
-### Process
+</details>
+
+<details>
+  <summary><h3>Process</h3></summary>
+
 - [[Meetings]]
 - [[Testing Plan]]
 - [[Contribution Guidelines]]
 - [[Installation Guide]]
+
+</details>
