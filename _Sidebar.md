@@ -1,7 +1,6 @@
 ## Jackpot Wiki
 
-### Home
-- [[Home]]
+### [[Home]]
 
 ### Part 2
 - [[UI Mockups & Storyboards (part 2)]]
