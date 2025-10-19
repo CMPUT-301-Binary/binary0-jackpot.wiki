@@ -23,8 +23,8 @@ Syed Reza Ali Abdi | [reza-abdi](https://github.com/reza-abdi)
   - [Team Members](https://github.com/CMPUT-301-Binary/binary0-jackpot/blob/main/doc/team.txt)
 
 - **Part 2**
+  - [Product Backlog](https://github.com/CMPUT-301-Binary/binary0-jackpot/issues)
   - [CRC Cards]
-  - [Product Backlog]
   - [User Interface Mockups and Storyboard Sequences]
 
 - **Part 3**
