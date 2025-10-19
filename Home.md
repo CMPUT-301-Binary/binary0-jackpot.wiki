@@ -1,6 +1,6 @@
 # Welcome to the Jackpot wiki!
 
-This is the Wiki for the CMPUT 301 Project made by Team 3 during the Winter 2025 Semester at the University of Alberta.
+This is the Wiki for the CMPUT 301 Project made during the Fall 2025 Semester at the University of Alberta.
 
 ## Team Members
 Name | GitHub
