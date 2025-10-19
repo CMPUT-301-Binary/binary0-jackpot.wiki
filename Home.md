@@ -14,9 +14,9 @@ This is the Wiki for the CMPUT 301 Project made by Team 3 during the Winter 2025
   - [Team Members](https://github.com/CMPUT-301-Binary/binary0-jackpot/blob/main/doc/team.txt)
 
 - **Part 2**
-  - [CRC Cards](google.com)
-  - [Product Backlog](google.com)
-  - [User Interface Mockups and Storyboard Sequences](google.com)
+  - [CRC Cards](www.google.com)
+  - [Product Backlog](www.google.com)
+  - [User Interface Mockups and Storyboard Sequences](www.google.com)
 
 - **Part 3**
   - [Updated User Interface Mockups]
