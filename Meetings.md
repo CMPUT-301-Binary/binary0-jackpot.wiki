@@ -1,7 +1,7 @@
 # Saturday October 18
 Presented work done during the week and started finalization of Project Part 2 Components.
 * Hatem:
-* Hooman:
+* Hooman:worked on making the story board.
 * Jesse:
 * Liam: Worked on CRC cards for OO Analysis
 * Ibrahim:
