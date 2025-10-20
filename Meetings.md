@@ -13,7 +13,7 @@ Started populating the project page with issues corresponding to each user story
 * Hatem:
 * Hooman: Done all labels of issues and other.
 * Jesse:
-* Liam: Entered issues 1.01.01 - 1.04.03 into the project page and set each risk level, as well as the story size units.
+* Liam: Entered issues 1.01.01 - 1.04.02 into the project page and set each risk level, as well as the story size units.
 * Ibrahim:
 * Reza:
 # Tuesday October 7
