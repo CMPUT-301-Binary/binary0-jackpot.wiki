@@ -11,7 +11,7 @@ Discussed weekly activity and determined groups for UI Storyboarding and OOA.
 # Saturday October 11
 Started populating the project page with issues corresponding to each user story from the project description.
 * Hatem:
-* Hooman:
+* Hooman: Done all labels of issues and other.
 * Jesse:
 * Liam: Entered issues 1.01.01 - 1.04.03 into the project page and set each risk level, as well as the story size units.
 * Ibrahim:
