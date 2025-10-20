@@ -25,7 +25,7 @@ Syed Reza Ali Abdi | [reza-abdi](https://github.com/reza-abdi)
 - **Part 2**
   - [Product Backlog](https://github.com/CMPUT-301-Binary/binary0-jackpot/issues)
   - [CRC Cards]
-  - [User Interface Mockups and Storyboard Sequences]
+  - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT-301-Binary/binary0-jackpot/wiki/UI-Mockups-%26-Storyboards-%28part-2%29)
 
 - **Part 3**
   - [Updated User Interface Mockups]
