@@ -2,7 +2,8 @@
 
 ## User Interface Mockups
 
-[Mockups pdf](https://github.com/CMPUT-301-Binary/binary0-jackpot/blob/main/doc/Part2/Binary0-jackpot.pdf)\n
+[Mockups pdf](https://github.com/CMPUT-301-Binary/binary0-jackpot/blob/main/doc/Part2/Binary0-jackpot.pdf)
+
 [Mockups pdf (annotated)](https://github.com/CMPUT-301-Binary/binary0-jackpot/blob/main/doc/Part2/StoryBoardPDF(annotated).pdf)
 
 ## Storyboard
