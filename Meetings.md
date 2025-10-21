@@ -4,7 +4,7 @@ Presented work done during the week and started finalization of Project Part 2 C
 * Hooman: Worked on making the story board.
 * Jesse: CRC Cards and OOA.
 * Liam: Worked on CRC cards for OO Analysis
-* Ibrahim: Worked on making and completing the story board
+* Ibrahim: Worked on making and completing the story board. Initialized the wiki and worked on the wiki pages.
 * Reza: Worked on making and completing the story board
 # Tuesday October 14 (TA)
 Discussed weekly activity and determined groups for UI Storyboarding and OOA. All members attended.
