@@ -1,6 +1,6 @@
 # Saturday October 18
 Presented work done during the week and started finalization of Project Part 2 Components.
-* Hatem:
+* Hatem: CRC cards and OA & acceptance criteria of half stories.
 * Hooman: Worked on making the story board.
 * Jesse:
 * Liam: Worked on CRC cards for OO Analysis
@@ -10,7 +10,7 @@ Presented work done during the week and started finalization of Project Part 2 C
 Discussed weekly activity and determined groups for UI Storyboarding and OOA.
 # Saturday October 11
 Started populating the project page with issues corresponding to each user story from the project description.
-* Hatem:
+* Hatem: entered the Organizer's user stories into the backlog with half descriptions of all stoires and worked on the story size and risk for all stories.
 * Hooman: Done all labels of issues and half of descriptions. 
 * Jesse:
 * Liam: Entered issues 1.01.01 - 1.04.02 into the project page and set each risk level, as well as the story size units.
