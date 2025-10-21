@@ -12,7 +12,7 @@ Discussed weekly activity and determined groups for UI Storyboarding and OOA. Al
 Started populating the project page with issues corresponding to each user story from the project description.
 * Hatem: entered the Organizer's user stories into the backlog with half descriptions of all stoires and worked on the story size and risk for all stories.
 * Hooman: Done all labels of issues and half of descriptions. 
-* Jesse:
+* Jesse: Contributed to the discussion of risk level and story points, and entered some issues.
 * Liam: Entered issues 1.01.01 - 1.04.02 into the project page and set each risk level, as well as the story size units.
 * Ibrahim:
 * Reza: Entered some issues, assigned all labels and descriptions.
