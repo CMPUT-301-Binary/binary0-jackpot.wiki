@@ -2,7 +2,7 @@
 Presented work done during the week and started finalization of Project Part 2 Components.
 * Hatem: CRC cards and OA & acceptance criteria of half stories & annotated the story board.
 * Hooman: Worked on making the story board.
-* Jesse:
+* Jesse: CRC Cards and OOA.
 * Liam: Worked on CRC cards for OO Analysis
 * Ibrahim:
 * Reza: Worked on making and completing the story board
