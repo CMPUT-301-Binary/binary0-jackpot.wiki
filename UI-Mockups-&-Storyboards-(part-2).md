@@ -4,9 +4,9 @@
 
 [Mockups pdf](https://github.com/CMPUT-301-Binary/binary0-jackpot/blob/main/doc/Part2/Binary0-jackpot.pdf)
 
-[Mockups pdf (annotated)](https://github.com/CMPUT-301-Binary/binary0-jackpot/blob/main/doc/Part2/StoryBoardPDF(annotated).pdf)
 
 ## Storyboard
+[Storyboard pdf (annotated with comments)](https://github.com/CMPUT-301-Binary/binary0-jackpot/blob/main/doc/Part2/StoryBoardPDF(annotated).pdf)
 <img
   src="https://raw.githubusercontent.com/CMPUT-301-Binary/binary0-jackpot/main/doc/Part2/Binary0-jackpot.png"
   alt="Storyboard Preview"
