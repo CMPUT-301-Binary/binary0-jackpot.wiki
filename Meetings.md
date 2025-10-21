@@ -6,8 +6,8 @@ Presented work done during the week and started finalization of Project Part 2 C
 * Liam: Worked on CRC cards for OO Analysis
 * Ibrahim:
 * Reza: Worked on making and completing the story board
-# Tuesday October 14
-Discussed weekly activity and determined groups for UI Storyboarding and OOA.
+# Tuesday October 14 (TA)
+Discussed weekly activity and determined groups for UI Storyboarding and OOA. All members attended.
 # Saturday October 11
 Started populating the project page with issues corresponding to each user story from the project description.
 * Hatem: entered the Organizer's user stories into the backlog with half descriptions of all stoires and worked on the story size and risk for all stories.
@@ -16,5 +16,5 @@ Started populating the project page with issues corresponding to each user story
 * Liam: Entered issues 1.01.01 - 1.04.02 into the project page and set each risk level, as well as the story size units.
 * Ibrahim:
 * Reza: Entered some issues, assigned all labels and descriptions.
-# Tuesday October 7
-Underwent the project introduction and debrief of requirements
+# Tuesday October 7 (TA)
+Underwent the project introduction and debrief of requirements. All members attended.
