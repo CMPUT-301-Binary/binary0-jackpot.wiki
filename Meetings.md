@@ -1,3 +1,5 @@
+# Tuesday October 21
+Discussed weekly activity and were debriefed on part 3. Started to assign initial tasks
 # Saturday October 18
 Presented work done during the week and started finalization of Project Part 2 Components.
 * Hatem: CRC cards and OA & acceptance criteria of half stories & annotated the story board.
