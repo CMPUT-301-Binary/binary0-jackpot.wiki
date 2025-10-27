@@ -1,10 +1,10 @@
 # Saturday October 25
-* Hatem: Worked on Skeleton code with everyone. 
-* Hooman: Worked on Skeleton code with everyone. 
-* Jesse: Worked on Skeleton code with everyone. 
-* Liam: Worked on Skeleton code with everyone. 
-* Ibrahim: Worked on Skeleton code with everyone. 
-* Reza: Worked on Skeleton code with everyone. 
+* Hatem: Worked on Skeleton code. 
+* Hooman: Worked on Skeleton code. 
+* Jesse: Worked on Skeleton code. 
+* Liam: Worked on Skeleton code. 
+* Ibrahim: Worked on Skeleton code. 
+* Reza: Worked on Skeleton code. 
 # Tuesday October 21
 Discussed weekly activity and were debriefed on part 3. Started to assign initial tasks
 # Saturday October 18
