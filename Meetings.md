@@ -1,7 +1,7 @@
 # Saturday October 25
-* Hatem: Worked on Skeleton code. 
-* Hooman: Worked on Skeleton code. 
-* Jesse: Worked on Skeleton code. 
+* Hatem: Worked on Skeleton code: Admin, Entrant, Organizer, Enrollment, Image, user. 
+* Hooman: Worked on Skeleton code: Admin, Entrant, Organizer, Enrollment, Image, user. 
+* Jesse: Worked on Skeleton code: Admin, Entrant, Organizer, Enrollment, Image, user. 
 * Liam: Worked on Skeleton code: Event class
 * Ibrahim: Worked on Skeleton code. 
 * Reza: Worked on Skeleton code. 
