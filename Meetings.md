@@ -2,7 +2,7 @@
 * Hatem: Worked on Skeleton code. 
 * Hooman: Worked on Skeleton code. 
 * Jesse: Worked on Skeleton code. 
-* Liam: Worked on Skeleton code. 
+* Liam: Worked on Skeleton code: Event class
 * Ibrahim: Worked on Skeleton code. 
 * Reza: Worked on Skeleton code. 
 # Tuesday October 21
