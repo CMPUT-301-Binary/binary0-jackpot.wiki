@@ -1,7 +1,7 @@
 # Tuesday October 28
 Went over feedback from Part 2 and changes to make to UI Mockups and Storyboard.  
 
-Things to consider changing:
+UI Mockups and Storyboard:
 - Please add a name to each of the mocked UI.  
 - For some screens there is no return button that returns to the previous screen (e.g. Page 2), please make sure to add it for all those sub-screens that need it.
 - Need to have UI Mockup for Edit Profile and then link it to the Edit Profile button in Profile Screen to better reflect US 01.02.02.
@@ -24,7 +24,12 @@ Consider renaming Titles to Categories
 - Page 7:
 The Replace button seems redundant. Consider removing it. (In admin view)
 - Page 9:
-The Select All button seems redundant. Consider removing it. (In admin view)
+The Select All button seems redundant. Consider removing it. (In admin view)  
+
+CRC Cards  
+- Missing activity classes, please make sure to add them.
+- You may also need controller classes, but it depends on how you are planning to implement your app. This is just a suggestion and is kind of optional.
+
 
 # Saturday October 25
 * Hatem: Worked on Skeleton code: Admin, Entrant, Organizer, Enrollment, Image, User. 
