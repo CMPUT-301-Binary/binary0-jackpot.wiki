@@ -1,6 +1,31 @@
 # Tuesday October 28
-Went over feedback from Part 2 and changes to make to UI Mockups and Storyboard.
-- Clarify US 01.07.01 and 01.05.05
+Went over feedback from Part 2 and changes to make to UI Mockups and Storyboard.  
+
+Things to consider changing:
+- Please add a name to each of the mocked UI.  
+- For some screens there is no return button that returns to the previous screen (e.g. Page 2), please make sure to add it for all those sub-screens that need it.
+- Need to have UI Mockup for Edit Profile and then link it to the Edit Profile button in Profile Screen to better reflect US 01.02.02.
+- Missing implementation for part of US 01.02.03. Cannot see the events that were not selected for.
+- Add a comment to explain how your app satisfies US 01.05.01.
+- May need clarification from the professor for US 01.05.05.
+- May need clarification from the professor for US 01.07.01. 
+- Seems that you are missing your implementation for US 01.06.01 in the storyboard sequence.
+- US 02.01.01 is partially missing. Need mockup for showcasing what the generated QR code looks like and how the organizer can save it to be used later.
+- Page 31 and Page 32 are a bit repetitive. Also for Page 31 the List Attendees button is a bit confusing. Consider revising the design for these two pages.
+- Need to redo storyboard sequences for US 02.02.02 part, please pay attention that they want a map for each event that shows the geolocation of people in its waiting list.
+- May need clarification from the professor for US 02.05.02.
+- Add a comment to explain how your app satisfies US 02.07.02.
+- Need clarification from the professor for US 03.03.01 and US 03.06.01. What do images refer to? Is it just for posters or images in general like also the profile image?
+- Page 2:
+Delete button’s location is not very intuitive: too easy to be pressed and also could cause confusion of what it is deleting. Consider changing it to a different location.
+- Page 3:
+Have Filter text or icon to show that those buttons are for filtering events to better reflect US 01.01.04.
+Consider renaming Titles to Categories
+- Page 7:
+The Replace button seems redundant. Consider removing it.
+- Page 9:
+The Select All button seems redundant. Consider removing it.
+
 # Saturday October 25
 * Hatem: Worked on Skeleton code: Admin, Entrant, Organizer, Enrollment, Image, User. 
 * Hooman: Worked on Skeleton code: Admin, Entrant, Organizer, Enrollment, Image, User. 
