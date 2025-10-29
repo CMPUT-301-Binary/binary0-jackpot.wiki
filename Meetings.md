@@ -8,12 +8,12 @@ Things to consider changing:
 - Missing implementation for part of US 01.02.03. Cannot see the events that were not selected for.
 - Add a comment to explain how your app satisfies US 01.05.01.
 - May need clarification from the professor for US 01.05.05.
-- May need clarification from the professor for US 01.07.01. 
+- May need clarification from the professor for US 01.07.01: to what extent should we record device info to log in users? Password and username on registration? prevents losing access when devices are lost
 - Seems that you are missing your implementation for US 01.06.01 in the storyboard sequence.
 - US 02.01.01 is partially missing. Need mockup for showcasing what the generated QR code looks like and how the organizer can save it to be used later.
 - Page 31 and Page 32 are a bit repetitive. Also for Page 31 the List Attendees button is a bit confusing. Consider revising the design for these two pages.
 - Need to redo storyboard sequences for US 02.02.02 part, please pay attention that they want a map for each event that shows the geolocation of people in its waiting list.
-- May need clarification from the professor for US 02.05.02.
+- May need clarification from the professor for US 02.05.02: Sample size specified beforehand or in the moment during a draw?
 - Add a comment to explain how your app satisfies US 02.07.02.
 - Need clarification from the professor for US 03.03.01 and US 03.06.01. What do images refer to? Is it just for posters or images in general like also the profile image?
 - Page 2:
