@@ -28,8 +28,9 @@ The Select All button seems redundant. Consider removing it. (In admin view)
 
 CRC Cards  
 - Missing activity classes, please make sure to add them.
-- You may also need controller classes, but it depends on how you are planning to implement your app. This is just a suggestion and is kind of optional.
+- You may also need controller classes, but it depends on how you are planning to implement your app. This is just a suggestion and is kind of optional.  
 
+Recommended: 3 XML files: Colours, Fonts, Font Sizes  
 
 # Saturday October 25
 * Hatem: Worked on Skeleton code: Admin, Entrant, Organizer, Enrollment, Image, User. 
