@@ -22,9 +22,9 @@ Delete button’s location is not very intuitive: too easy to be pressed and als
 Have Filter text or icon to show that those buttons are for filtering events to better reflect US 01.01.04.
 Consider renaming Titles to Categories
 - Page 7:
-The Replace button seems redundant. Consider removing it.
+The Replace button seems redundant. Consider removing it. (In admin view)
 - Page 9:
-The Select All button seems redundant. Consider removing it.
+The Select All button seems redundant. Consider removing it. (In admin view)
 
 # Saturday October 25
 * Hatem: Worked on Skeleton code: Admin, Entrant, Organizer, Enrollment, Image, User. 
