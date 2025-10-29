@@ -1,9 +1,12 @@
+# Tuesday October 28
+Went over feedback from Part 2 and changes to make to UI Mockups and Storyboard.
+- Clarify US 01.07.01 and 01.05.05
 # Saturday October 25
 * Hatem: Worked on Skeleton code: Admin, Entrant, Organizer, Enrollment, Image, User. 
 * Hooman: Worked on Skeleton code: Admin, Entrant, Organizer, Enrollment, Image, User. 
 * Jesse: Worked on Skeleton code: Admin, Entrant, Organizer, Enrollment, Image, User. 
 * Liam: Worked on Skeleton code: Event class
-* Ibrahim: Worked on Skeleton code. 
+* Ibrahim: Worked on Skeleton code: Notification class 
 * Reza: Worked on Skeleton code. 
 # Tuesday October 21
 Discussed weekly activity and were debriefed on part 3. Started to assign initial tasks
