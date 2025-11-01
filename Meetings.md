@@ -3,7 +3,7 @@ Configured Firebase, created all required classes, started project views and lay
 * Hatem: 
 * Hooman: 
 * Jesse: 
-* Liam: Added Activity Classes, started Event and Entrant method implementation/backend
+* Liam: Added Activity classes, started Event and Entrant method implementation/backend
 * Ibrahim: 
 * Reza: 
 # Tuesday October 28
