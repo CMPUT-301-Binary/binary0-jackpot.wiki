@@ -1,3 +1,11 @@
+# Saturday November 1
+Configured Firebase, created all required classes, started project views and layout files, and re-distributed tasks
+* Hatem: 
+* Hooman: 
+* Jesse: 
+* Liam: Added Activity Classes, started Event and Entrant method implementation/backend
+* Ibrahim: 
+* Reza: 
 # Tuesday October 28
 Went over feedback from Part 2 and changes to make to UI Mockups and Storyboard.  
 
