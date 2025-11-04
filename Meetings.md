@@ -1,7 +1,7 @@
 # Saturday November 1
 Configured Firebase, created all required classes, started project views and layout files, and re-distributed tasks
 * Hatem: 
-* Hooman: 
+* Hooman: Made the side bar and bottom bar with navigation and the skeleton pages. Finished the geolocation on/off button for the entrant. 
 * Jesse: 
 * Liam: Added Activity classes, started Event and Entrant method implementation/backend
 * Ibrahim: 
