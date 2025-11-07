@@ -12,7 +12,7 @@
 <img
   src="https://github.com/CMPUT-301-Binary/binary0-jackpot/blob/main/doc/Part%203/NEW-Binary0-jackpot.png?raw=true"
   alt="Storyboard Preview"
-  width="700"
+  width="1400"
 />
 
 ### Citation for Software Used:
