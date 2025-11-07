@@ -2,7 +2,7 @@
 
 ## User Interface Mockups
 <img
-  src="doc/Part 3/Mockups.png"
+  src="doc/Part 3/Mockups.png](https://github.com/CMPUT-301-Binary/binary0-jackpot/blob/main/doc/Part%203/Mockups.png?raw=true)"
   alt="Storyboard Preview"
   width="700"
 />
