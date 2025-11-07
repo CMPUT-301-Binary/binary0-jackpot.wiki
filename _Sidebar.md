@@ -4,7 +4,7 @@
 
 ### Part 2
 - [[UI Mockups & Storyboards (part 2)]]
-- [[CRC Cards (part 2)]]
+- [[CRC Cards]]
 
 ### Part 3
 - [[UI Mockups & Storyboards (part 3)]]
