@@ -1,1 +1,2 @@
-[Jackpot OOA.drawio.pdf](https://github.com/user-attachments/files/23427109/Jackpot.OOA.drawio.pdf)
+
+<img width="5101" height="5500" alt="Jackpot OOA-UML drawio (1)" src="https://github.com/user-attachments/assets/ba5a7bfe-9d09-4f31-b262-2bd916a559af" />
