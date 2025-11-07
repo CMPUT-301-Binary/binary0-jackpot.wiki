@@ -1,8 +1,12 @@
 # Project Part 3 Storyboard and UI Mockup
 
 ## User Interface Mockups
+<img
+  src="doc/Part 3/Mockups.png"
+  alt="Storyboard Preview"
+  width="700"
+/>
 
-[Mockups pdf](PUT-YOUR-PART3-MOCKUPS-PDF-URL-HERE)
 
 ## Storyboard
 [Storyboard pdf (annotated with comments)](PUT-YOUR-PART3-STORYBOARD-PDF-URL-HERE)
