@@ -4,12 +4,12 @@
 
 ### Part 2
 - [[UI Mockups & Storyboards (part 2)]]
-- [[CRC Cards]]
+- [[CRC Cards (part 2)]]
 
 ### Part 3
-- [[UI Mockups & Storyboards (part 2)]]
-- [[CRC Cards]]
-- [[UML Diagram]]
+- [[UI Mockups & Storyboards (part 3)]]
+- [[CRC Cards (part 3)]]
+- [[UML Diagram (part 3)]]
 
 ### Process
 - [[Meetings]]
