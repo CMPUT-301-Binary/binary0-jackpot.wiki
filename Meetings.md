@@ -1,3 +1,5 @@
+# Tuesday November 18
+Reviewed part 3 feedback and identified tasks to correct missing elements
 # Saturday November 15
 Distributed second half of tasks
 * Hatem: decided on new tasks
