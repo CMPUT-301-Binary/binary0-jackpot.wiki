@@ -6,6 +6,14 @@ Distributed second half of tasks
 * Liam: decided on new tasks
 * Ibrahim: decided on new tasks
 * Reza: decided on new tasks
+# Tuesday November 4
+Received Part 4 debrief and confirmed final week push for part 3
+* Hatem: 
+* Hooman: 
+* Jesse: 
+* Liam: Configured the Events Tab and events you are in the waiting list for. Also created database query functionality. Wrote some unit and intent tests.
+* Ibrahim: 
+* Reza:
 # Saturday November 1
 Configured Firebase, created all required classes, started project views and layout files, and re-distributed tasks
 * Hatem: 
