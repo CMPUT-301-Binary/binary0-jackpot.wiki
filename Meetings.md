@@ -1,3 +1,11 @@
+# Saturday November 15
+Distributed second half of tasks
+* Hatem: decided on new tasks
+* Hooman: decided on new tasks
+* Jesse: decided on new tasks
+* Liam: decided on new tasks
+* Ibrahim: decided on new tasks
+* Reza: decided on new tasks
 # Saturday November 1
 Configured Firebase, created all required classes, started project views and layout files, and re-distributed tasks
 * Hatem: 
