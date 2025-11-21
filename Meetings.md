@@ -14,15 +14,15 @@ Received Part 4 debrief and confirmed final week push for part 3
 * Hooman: 
 * Jesse: 
 * Liam: Configured the Events Tab and events you are in the waiting list for. Also created database query functionality. Wrote some unit and intent tests.
-* Ibrahim: 
+* Ibrahim: Worked on update image as organizer from the events page, and ensured images updated everywhere in the app when uploaded. Also wrote Java docs for half of the classes.
 * Reza:
 # Saturday November 1
 Configured Firebase, created all required classes, started project views and layout files, and re-distributed tasks
 * Hatem: 
 * Hooman: Made the side bar and bottom bar with navigation and the skeleton pages. Finished the geolocation on/off button for the entrant. 
 * Jesse: 
-* Liam: Added Activity classes, started Event and Entrant method implementation/backend
-* Ibrahim: 
+* Liam: Added Activity classes, started Event and Entrant method implementation/back-end
+* Ibrahim: Worked on event creation page (front-end and back-end). Ensured input validation for the form.
 * Reza: 
 # Tuesday October 28
 Went over feedback from Part 2 and changes to make to UI Mockups and Storyboard.  
