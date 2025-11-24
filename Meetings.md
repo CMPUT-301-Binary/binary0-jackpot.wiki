@@ -1,3 +1,11 @@
+# Saturday November 22
+Worked on the final project stories and part 3 feedback
+* Hatem: 
+* Hooman: 
+* Jesse: 
+* Liam: Wrote more tests and discussed backend/frontend implementations
+* Ibrahim:
+* Reza: 
 # Tuesday November 18
 Reviewed part 3 feedback and identified tasks to correct missing elements
 # Saturday November 15
