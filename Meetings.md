@@ -1,7 +1,7 @@
 # Saturday November 22
 Worked on the final project stories and part 3 feedback
 * Hatem: 
-* Hooman: 
+* Hooman: Implemented Location for users fully.
 * Jesse: 
 * Liam: Wrote more tests and discussed backend/frontend implementations
 * Ibrahim:
