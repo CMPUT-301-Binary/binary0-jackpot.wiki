@@ -2,7 +2,7 @@
 Worked on the final project stories and part 3 feedback
 * Hatem: Fixed the bugs from the part 3 feedback + fixed the join button logic for all user types
 * Hooman: Implemented Location for users fully.
-* Jesse: 
+* Jesse: Brainstorm event draw/notification functionality
 * Liam: Wrote more tests and discussed backend/frontend implementations
 * Ibrahim:
 * Reza: 
