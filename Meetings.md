@@ -5,7 +5,7 @@ Worked on the final project stories and part 3 feedback
 * Jesse: Brainstorm event draw/notification functionality
 * Liam: Wrote more tests and discussed backend/frontend implementations
 * Ibrahim:
-* Reza: 
+* Reza: Brainstormed, and started implementing some frontend pages
 # Tuesday November 18
 Reviewed part 3 feedback and identified tasks to correct missing elements
 # Saturday November 15
