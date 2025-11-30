@@ -19,7 +19,7 @@ Distributed second half of tasks
 # Tuesday November 4
 Received Part 4 debrief and confirmed final week push for part 3
 * Hatem: 
-* Hooman: 
+* Hooman: Made QR code functionality, fixing event page for organizer and entrant, navigation for all main pages 
 * Jesse: 
 * Liam: Configured the Events Tab and events you are in the waiting list for. Also created database query functionality. Wrote some unit and intent tests.
 * Ibrahim: Worked on update image as organizer from the events page, and ensured images updated everywhere in the app when uploaded. Also wrote Java docs for half of the classes.
