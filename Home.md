@@ -34,6 +34,6 @@ Syed Reza Ali Abdi | [reza-abdi](https://github.com/reza-abdi)
 
 - **Part 4**
   - [Final User Interface Mockups]
-  - [Final UML Diagram]
+  - [Final UML Diagram](https://github.com/CMPUT-301-Binary/binary0-jackpot/wiki/UML-Diagram-(part-4))
 
 
