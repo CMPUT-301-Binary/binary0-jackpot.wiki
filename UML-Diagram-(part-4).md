@@ -1,2 +1,3 @@
 
-<img width="1421" height="1027" alt="Jackpot OOA-UML drawio (8)" src="https://github.com/user-attachments/assets/20ad7a10-4cbd-4b5c-a844-b73ede528673" />
+
+<img width="1920" height="1080" alt="Jackpot OOA-UML drawio (9)" src="https://github.com/user-attachments/assets/39733142-a01f-4953-abff-9a48ffc28260" />
