@@ -1,6 +1,5 @@
 # Project Part 3 Storyboard and UI Mockup
-
-Note: you may need to download the photos and zoom in.
+- Note: you may need to download the photos and zoom in.
 
 ## User Interface Mockups
 <img
