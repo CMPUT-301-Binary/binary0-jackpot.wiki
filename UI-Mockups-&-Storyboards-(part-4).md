@@ -2,15 +2,15 @@
 
 ## User Interface Mockups
 <img
-  src=""
-  alt="UI Mockup sPreview"
+  src="https://github.com/CMPUT-301-Binary/binary0-jackpot/blob/54c14b11945dabb91119cf9e94d19fb93d35e948/doc/Part%204/Binary0-jackpot-part4.png"
+  alt="UI Mockup Preview"
   width="700"
 />
 
 
 ## Storyboard
 <img
-  src=""
+  src="https://github.com/CMPUT-301-Binary/binary0-jackpot/blob/a107bfe9a5390e00832811440edb96d8030a31b9/doc/Part%204/Storyboard-part4.png"
   alt="Storyboard Preview"
   width="2000"
 />
