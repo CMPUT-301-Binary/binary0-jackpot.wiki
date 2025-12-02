@@ -4,14 +4,14 @@
 * Jesse:
 * Liam: Continued tests and discussed final edits
 * Ibrahim:
-* Reza:
+* Reza: Finished up the figma and storyboard
 # Saturday November 29
 * Hatem: Finished my user stories and helped others
 * Hooman:
 * Jesse:
 * Liam: Continued writing tests and helped with the organizer events tab
 * Ibrahim:
-* Reza:
+* Reza: Finished up my user stories and fixed up some of the frontend
 # Saturday November 22
 Worked on the final project stories and part 3 feedback
 * Hatem: Fixed the bugs from the part 3 feedback + fixed the join button logic for all user types
