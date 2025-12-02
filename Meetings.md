@@ -4,7 +4,7 @@
 * Jesse:
 * Liam: Continued tests and discussed final edits
 * Ibrahim:
-* Reza: Finished up the figma and storyboard
+* Reza: Finished up the figma mockups and storyboard
 # Saturday November 29
 * Hatem: Finished my user stories and helped others
 * Hooman:
