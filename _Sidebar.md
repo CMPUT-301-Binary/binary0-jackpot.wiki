@@ -11,7 +11,7 @@
 - [[CRC Cards (part 3)]]
 - [[UML Diagram (part 3)]]
 
-### Part 3
+### Part 4
 - [[UI Mockups & Storyboards (part 4)]]
 
 ### Process
