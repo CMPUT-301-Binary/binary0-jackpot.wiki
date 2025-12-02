@@ -12,7 +12,7 @@
 - [[UML Diagram (part 3)]]
 
 ### Part 3
-- [[UI Mockups & Storyboards (part4)]]
+- [[UI Mockups & Storyboards (part 4)]]
 
 ### Process
 - [[Meetings]]
