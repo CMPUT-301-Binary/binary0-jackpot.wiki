@@ -1,12 +1,12 @@
 # Monday December 1
-* Hatem:
+* Hatem: bug fixes and cleanup
 * Hooman:
 * Jesse:
 * Liam: Continued tests and discussed final edits
 * Ibrahim:
 * Reza:
 # Saturday November 29
-* Hatem:
+* Hatem: Finished my user stories and helped others
 * Hooman:
 * Jesse:
 * Liam: Continued writing tests and helped with the organizer events tab
