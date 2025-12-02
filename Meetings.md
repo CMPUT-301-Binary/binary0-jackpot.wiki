@@ -1,14 +1,14 @@
 # Monday December 1
 * Hatem: bug fixes and cleanup
 * Hooman:
-* Jesse:
+* Jesse: Finished with the CRC Cards and UML Diagram
 * Liam: Continued tests and discussed final edits
 * Ibrahim:
 * Reza: Finished up the figma mockups and storyboard
 # Saturday November 29
 * Hatem: Finished my user stories and helped others
 * Hooman:
-* Jesse:
+* Jesse: Finished up my user stories
 * Liam: Continued writing tests and helped with the organizer events tab
 * Ibrahim:
 * Reza: Finished up my user stories and fixed up some of the frontend
@@ -34,7 +34,7 @@ Distributed second half of tasks
 Received Part 4 debrief and confirmed final week push for part 3
 * Hatem: 
 * Hooman: Made QR code functionality, fixing event page for organizer and entrant, navigation for all main pages 
-* Jesse: 
+* Jesse: Worked on event creation page, worked on database backend for image selection, worked on my user stories.
 * Liam: Configured the Events Tab and events you are in the waiting list for. Also created database query functionality. Wrote some unit and intent tests.
 * Ibrahim: Worked on update image as organizer from the events page, and ensured images updated everywhere in the app when uploaded. Also wrote Java docs for half of the classes.
 * Reza: Finished off all the assigned issues, completed updating the figma and storyboard
@@ -42,7 +42,7 @@ Received Part 4 debrief and confirmed final week push for part 3
 Configured Firebase, created all required classes, started project views and layout files, and re-distributed tasks
 * Hatem: 
 * Hooman: Made the side bar and bottom bar with navigation and the skeleton pages. Finished the geolocation on/off button for the entrant. 
-* Jesse: 
+* Jesse: Worked on event creation page.
 * Liam: Added Activity classes, started Event and Entrant method implementation/back-end
 * Ibrahim: Worked on event creation page (front-end and back-end). Ensured input validation for the form.
 * Reza: Worked on making the entire home page, including showing of events and filters. 
