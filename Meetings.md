@@ -1,13 +1,13 @@
 # Monday December 1
 * Hatem: bug fixes and cleanup
-* Hooman:
+* Hooman: Organizer notification done, bug in free spots for events fixed.
 * Jesse: Finished with the CRC Cards and UML Diagram
 * Liam: Continued tests and discussed final edits
 * Ibrahim: Finished up my user stories. Added functionality for "Notify All" and individual "Notify" buttons. Also added toasts / indicators in event creation form to help user know what entry is invalid and why.
 * Reza: Finished up the figma mockups and storyboard
 # Saturday November 29
 * Hatem: Finished my user stories and helped others
-* Hooman:
+* Hooman: Implemented map page, added geo location check for joining events, added criteria for events, admin notification done.
 * Jesse: Finished up my user stories
 * Liam: Continued writing tests and helped with the organizer events tab
 * Ibrahim: Worked on my user stories. Made draw lottery page frontend and worked on drawing logic in backend. Also fixed up appropriate tests for drawing. Added logic for invited list. 
