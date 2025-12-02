@@ -11,6 +11,9 @@
 - [[CRC Cards (part 3)]]
 - [[UML Diagram (part 3)]]
 
+### Part 3
+- [[UI Mockups & Storyboards (part4)]]
+
 ### Process
 - [[Meetings]]
 - [[Testing Plan]]
